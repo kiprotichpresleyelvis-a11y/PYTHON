@@ -1,38 +1,9 @@
-# Python dictionary
-person= {
-    "firstname" : "John",
-    "lastname" : "Doe",
-    "age"       :  22,
-    "salary"    :  44000,
-    "favourite colors" : [ "blue", "green"]
-}
-
-print(person)
-
-# Accessing key-value 
-print(person ["firstname"])
-print(person ["lastname"])
-print(person ["salary"])
-
-# update key value pairs    
-person["age"]=34
-print(person)
-
-# update the firstname
-person["firstname"]= "Elvis"
-print(person)
-
-person["lastname"]= "Kiprotich"
-print(person)
-
-# adding a new key value pair
-person["passport"] = "P0667621500"
-print(person)
-
-# delete the salary 
-del person["salary"]
-print(person)
-
-# delete first name 
-del person[ "firstname"]
-print(person)
+# if ..elif..else statement 
+# works for multilple conditions 
+number =0
+if(number>0) :
+    print("number is positive")
+elif (number<0) :
+    print("number is negative")
+else :
+    print("number is zero")
